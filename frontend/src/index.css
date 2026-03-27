@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gold: #c9a84c;
+  --color-gold-light: #e0c068;
+  --color-gold-dim: #8a6d28;
+  --color-black-soft: #0a0a0a;
+  --color-black-card: #0f0f0f;
+  
+  --font-sans: 'Product Sans', 'Google Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-serif: 'Playfair Display', ui-serif, Georgia, serif;
+}
+
+body {
+  @apply bg-black text-white antialiased;
+  overflow-x: hidden;
+}
+
+/* Base utility for smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}

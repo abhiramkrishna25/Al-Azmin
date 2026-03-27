@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Al Azmin Perfumes | Timeless Scents. Lasting Impressions.</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="main.css" />
+    <!-- GSAP Core & ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+
+<body class="bg-cream text-dark">
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-left">
+            <a href="#" class="nav-link">SHOP</a>
+            <a href="#" class="nav-link">SALE</a>
+            <a href="#" class="nav-link">JOURNAL</a>
+            <a href="#" class="nav-link">ABOUT</a>
+        </div>
+        <div class="nav-logo">
+            AL AZMIN
+        </div>
+        <div class="nav-right">
+            <button class="nav-icon-btn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <circle cx="11" cy="11" r="8" />
+                    <path d="m21 21-4.35-4.35" />
+                </svg>
+            </button>
+            <button class="nav-icon-btn nav-cart">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+                    <line x1="3" y1="6" x2="21" y2="6" />
+                    <path d="M16 10a4 4 0 0 1-8 0" />
+                </svg>
+                <div class="cart-badge">0</div>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Image-Matched GSAP Hero Section -->
+    <header class="hero frag-hero" id="hero">
+
+        <!-- Left Column: Category List -->
+        <div class="frag-left">
+            <ul class="frag-category-list">
+                <li class="frag-cat-item gs-hero-item"><span class="cat-dot"></span> Fresh Fragrances</li>
+                <li class="frag-cat-item gs-hero-item"><span class="cat-dot"></span> Floral Fragrances</li>
+                <li class="frag-cat-item gs-hero-item"><span class="cat-dot"></span> Oceanic Fragrances</li>
+            </ul>
+            <!-- Left circular product image -->
+            <div class="frag-img-circle left-circle gs-hero-item">
+                <img src="images/rose_royale.png" alt="Floral Perfume" />
+            </div>
+        </div>
+
+        <!-- Center Column: Main headline and CTAs -->
+        <div class="frag-center">
+            <div class="frag-headline-wrap">
+                <h1 class="frag-headline">
+                    <span class="frag-line" id="line1">The Fragrance</span>
+                    <span class="frag-line" id="line2">of Life</span>
+                </h1>
+                <!-- Spinning circular text badge -->
+                <div class="frag-spin-badge">
+                    <svg viewBox="0 0 120 120" class="spin-svg">
+                        <defs>
+                            <path id="circle-path" d="M 60,60 m -45,0 a 45,45 0 1,1 90,0 a 45,45 0 1,1 -90,0"/>
+                        </defs>
+                        <text class="spin-text" font-size="11.5" fill="#1A1D1A" letter-spacing="2">
+                            <textPath href="#circle-path">The Perfume World • The Perfume World •</textPath>
+                        </text>
+                    </svg>
+                    <span class="spin-icon">⬡</span>
+                </div>
+                <!-- Warm gradient blob behind the text -->
+                <div class="frag-blob"></div>
+            </div>
+
+            <p class="frag-subtitle gs-hero-item">Buy Popular Colognes on Sale at a Discount</p>
+
+            <div class="frag-cta-row gs-hero-item">
+                <div class="frag-offer-pill">
+                    <span class="pill-pct">25% Off</span>
+                    <span class="pill-sub">on all New Arrivals</span>
+                </div>
+                <button class="frag-explore-btn">
+                    <span>Explore</span>
+                    <span>More</span>
+                    <svg class="explore-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Right Column -->
+        <div class="frag-right">
+            <!-- Right circular product image -->
+            <div class="frag-img-circle right-circle gs-hero-item">
+                <img src="images/amber_musk.png" alt="Amber Perfume" />
+            </div>
+            <!-- Reviews badge -->
+            <div class="frag-reviews gs-hero-item">
+                <div class="avatars">
+                    <img src="https://i.pravatar.cc/100?img=10" alt="Reviewer" />
+                    <img src="https://i.pravatar.cc/100?img=20" alt="Reviewer" />
+                    <img src="https://i.pravatar.cc/100?img=30" alt="Reviewer" />
+                </div>
+                <div class="frag-review-text">
+                    <strong>150+</strong> Well Reviews
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Info Marquee -->
+    <div class="info-marquee bg-dark text-cream">
+        <div class="marquee-content">
+            24/7 SUPPORT <span class="dot">•</span>
+            30 DAY RETURN POLICY <span class="dot">•</span>
+            LONG LASTING FRAGRANCES <span class="dot">•</span>
+            RAPID SHIPPING <span class="dot">•</span>
+            24/7 SUPPORT <span class="dot">•</span>
+            30 DAY RETURN POLICY <span class="dot">•</span>
+            LONG LASTING FRAGRANCES <span class="dot">•</span>
+            RAPID SHIPPING <span class="dot">•</span>
+            24/7 SUPPORT <span class="dot">•</span>
+            30 DAY RETURN POLICY <span class="dot">•</span>
+            LONG LASTING FRAGRANCES <span class="dot">•</span>
+            RAPID SHIPPING <span class="dot">•</span>
+        </div>
+    </div>
+
+    <!-- Categories Section -->
+    <section class="categories-section p-section" id="categories">
+        <div class="categories-left">
+            <h2 class="section-title gs-fade-up">CATEGORIES</h2>
+            <div class="categories-image-wrapper gs-fade-up mt-8">
+                <img src="images/ingredients.png" alt="Categories" class="rounded-image" />
+            </div>
+        </div>
+        <div class="categories-right">
+            <div class="category-pill gs-fade-right">
+                <span class="category-pill-name">MEN'S FRAGRANCES <span class="category-pill-desc">- Discover
+                        Collection</span></span>
+                <button class="icon-circle">↗</button>
+            </div>
+            <div class="category-pill active gs-fade-right">
+                <span class="category-pill-name">WOMEN'S FRAGRANCES <span class="category-pill-desc">- Allure Women's
+                        Collection</span></span>
+                <button class="icon-circle dark">↗</button>
+            </div>
+            <div class="category-pill gs-fade-right">
+                <span class="category-pill-name">UNISEX SCENTS <span class="category-pill-desc">- Beyond
+                        Genders</span></span>
+                <button class="icon-circle">↗</button>
+            </div>
+            <div class="category-pill gs-fade-right">
+                <span class="category-pill-name">LUXURY COLLECTION <span class="category-pill-desc">- Prestige Scents
+                        For Both</span></span>
+                <button class="icon-circle">↗</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Philosophy Dark Banner -->
+    <section class="philosophy-banner bg-dark text-cream text-center" id="philosophy">
+        <p class="philosophy-text gs-text-reveal">
+            AT <span class="text-orange">AL AZMIN</span>, WE BELIEVE FRAGRANCE IS MORE THAN<br>
+            JUST A SCENT — IT'S AN EXPERIENCE. OUR PERFUMES<br>
+            ARE CRAFTED WITH THE FINEST INGREDIENTS,<br>
+            BLENDING TRADITION AND MODERN ARTISTRY TO<br>
+            CREATE UNFORGETTABLE FRAGRANCES.
+        </p>
+        <button class="btn-outline-cream mt-8 gs-fade-up">Read More <span class="btn-arrow">→</span></button>
+    </section>
+
+    <!-- Exquisite Fragrances Grid -->
+    <section class="exquisite-section p-section" id="exquisite">
+        <h2 class="section-title text-center gs-fade-up">INDULGE IN EXQUISITE <span
+                class="text-orange">FRAGRANCES</span></h2>
+        <p class="text-center gs-fade-up subtitle">ELEVATE YOUR AURA WITH OUR METICULOUSLY CRAFTED PERFUMES THAT
+            CAPTIVATE AND INSPIRE</p>
+
+        <div class="exquisite-filters gs-fade-up">
+            <div class="filter-group">
+                <button class="filter-btn">All</button>
+                <button class="filter-btn active">Best Seller</button>
+                <button class="filter-btn">For Him</button>
+                <button class="filter-btn">For Her</button>
+                <button class="filter-btn">Discovery</button>
+                <button class="filter-btn">Luxury And Premium</button>
+            </div>
+            <div class="filter-actions">
+                <button class="filter-btn dark">Show More <span>↓</span></button>
+            </div>
+        </div>
+
+        <div class="product-grid">
+            <!-- Card 1 -->
+            <div class="full-card gs-fade-up">
+                <div class="full-card-image bg-blue">
+                    <div class="card-tags">
+                        <span class="tag-hot">HOT</span>
+                        <div class="card-actions">
+                            <span class="icon-heart">🤍</span>
+                        </div>
+                    </div>
+                    <img src="images/oud_noir.png" alt="Noir Perfume" />
+                    <div class="card-glass-panel">
+                        <div class="glass-info">
+                            <strong>Noir Perfume</strong>
+                            <span>Men Fragrance Selection</span>
+                        </div>
+                        <button class="btn-cart-circle">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1d1e1f"
+                                stroke-width="2">
+                                <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+                                <line x1="3" y1="6" x2="21" y2="6" />
+                                <path d="M16 10a4 4 0 0 1-8 0" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="full-card-footer">
+                    <button class="btn-add-cart dark">Add To Cart <span>+</span> $125.00</button>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="full-card gs-fade-up">
+                <div class="full-card-image bg-purple">
+                    <div class="card-tags">
+                        <span class="tag-hot">HOT</span>
+                        <div class="card-actions">
+                            <span class="icon-heart">🤍</span>
+                        </div>
+                    </div>
+                    <img src="images/rose_royale.png" alt="Rose Perfume" />
+                    <div class="card-glass-panel">
+                        <div class="glass-info">
+                            <strong>Rose Perfume</strong>
+                            <span>Women Fragrance Selection</span>
+                        </div>
+                        <button class="btn-cart-circle">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1d1e1f"
+                                stroke-width="2">
+                                <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+                                <line x1="3" y1="6" x2="21" y2="6" />
+                                <path d="M16 10a4 4 0 0 1-8 0" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="full-card-footer">
+                    <button class="btn-add-cart dark">Add To Cart <span>+</span> $145.00</button>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="full-card gs-fade-up">
+                <div class="full-card-image bg-orange-gradient">
+                    <div class="card-tags">
+                        <span class="tag-hot">HOT</span>
+                        <div class="card-actions">
+                            <span class="icon-heart">🤍</span>
+                        </div>
+                    </div>
+                    <img src="images/amber_musk.png" alt="Amber Perfume" />
+                    <div class="card-glass-panel">
+                        <div class="glass-info">
+                            <strong>Amber Perfume</strong>
+                            <span>Unisex Fragrance Selection</span>
+                        </div>
+                        <button class="btn-cart-circle">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1d1e1f"
+                                stroke-width="2">
+                                <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+                                <line x1="3" y1="6" x2="21" y2="6" />
+                                <path d="M16 10a4 4 0 0 1-8 0" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="full-card-footer">
+                    <button class="btn-add-cart light">Sold Out</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Luxury & Elegance -->
+    <section class="luxury-section p-section bg-cream" id="luxury">
+        <div class="luxury-left">
+            <h2 class="section-title gs-fade-up">EXPERIENCE LUXURY &<br>ELEGANCE</h2>
+            <p class="subtitle gs-fade-up mt-4">Discover the artistry behind our exquisite perfumes, where each
+                fragrance is a masterpiece.</p>
+            <div class="feature-list gs-fade-up mt-8">
+                <div class="feature-item">
+                    <div class="feature-icon bg-orange-light text-orange">✨</div>
+                    <div class="feature-text">
+                        <h4 class="text-orange">Long-Lasting Fragrance</h4>
+                        <p>Enjoy scents that endure throughout the day, ensuring you always leave an impression.</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon bg-orange-light text-orange">🌿</div>
+                    <div class="feature-text">
+                        <h4 class="text-orange">Premium Quality Ingredients</h4>
+                        <p>Crafted with the finest botanical extracts and rare essences for an unparalleled olfactory
+                            journey.</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon bg-orange-light text-orange">🌱</div>
+                    <div class="feature-text">
+                        <h4 class="text-orange">Sustainably Sourced</h4>
+                        <p>Ethically harvested ingredients combined with eco-conscious practices to protect nature's
+                            beauty.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="luxury-right gs-fade-up">
+            <div class="circular-image-frame">
+                <img src="images/brand_hero.png" alt="Luxury Perfume" />
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Collections -->
+    <section class="collections-section p-section text-center" id="collections">
+        <h2 class="section-title gs-fade-up">DISCOVER FEATURED <span class="text-orange">COLLECTIONS</span></h2>
+        <p class="subtitle gs-fade-up">Curated selections tailored to match your unique style and essence.</p>
+
+        <div class="collection-images">
+            <div class="row row-5 gs-stagger">
+                <div class="col-img"><img src="images/amber_musk.png" class="bg-blue-light" alt="C1" /></div>
+                <div class="col-img"><img src="images/oud_noir.png" class="bg-gray" alt="C2" /></div>
+                <div class="col-img"><img src="images/rose_royale.png" class="bg-peach" alt="C3" /></div>
+                <div class="col-img"><img src="images/white_elixir.png" class="bg-dark" alt="C4" /></div>
+                <div class="col-img"><img src="images/amber_musk.png" class="bg-gray-light" alt="C5" /></div>
+            </div>
+            <div class="row row-5 gs-stagger">
+                <div class="col-img"><img src="images/white_elixir.png" class="bg-purple-light" alt="C6" /></div>
+                <div class="col-img"><img src="images/amber_musk.png" class="bg-brown" alt="C7" /></div>
+                <div class="col-img"><img src="images/rose_royale.png" class="bg-pink" alt="C8" /></div>
+                <div class="col-img"><img src="images/oud_noir.png" class="bg-beige" alt="C9" /></div>
+                <div class="col-img"><img src="images/ingredients.png" class="bg-orange-light" alt="C10" /></div>
+            </div>
+        </div>
+
+        <div class="collection-labels mt-8 gs-fade-up">
+            <div class="col-label">
+                <strong>Men's Collection</strong>
+                <span>80+ Products</span>
+            </div>
+            <button class="btn-circle-dark">→</button>
+            <div class="col-label">
+                <strong>Women's Collection</strong>
+                <span>120+ Products</span>
+            </div>
+            <button class="btn-circle-dark">→</button>
+            <div class="col-label">
+                <strong>Luxury Collection</strong>
+                <span>40+ Products</span>
+            </div>
+            <button class="btn-circle-none">↗</button>
+        </div>
+    </section>
+
+    <!-- Premium Ingredients -->
+    <section class="ingredients-section p-section">
+        <div class="ingredients-split">
+            <div class="ingredients-image gs-fade-right">
+                <img src="images/ingredients.png" alt="Woman applying perfume" class="rounded-large" />
+            </div>
+            <div class="ingredients-text gs-fade-left">
+                <h2 class="section-title text-dark">PREMIUM INGREDIENTS<br>THE ESSENCE OF LUXURY</h2>
+                <p class="mt-4">Our perfumes are crafted using only the most exquisite ingredients sourced from around
+                    the globe. From exotic floral absolute to rare woods and resins, every drop is a testament to
+                    quality and refinement to create a truly unforgettable scent experience.</p>
+                <div class="mt-8">
+                    <button class="btn-outline-dark">Know More <span class="btn-arrow">→</span></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Best Sellers -->
+    <section class="best-sellers-section p-section bg-cream" id="bestsellers">
+        <h2 class="section-title text-center text-orange gs-fade-up">BEST SELLERS & <span
+                class="text-dark">TRENDING</span> PERFUMES</h2>
+        <p class="subtitle text-center gs-fade-up">Explore the perfumes loved by our enthusiasts across the globe</p>
+
+        <div class="pill-product-grid gs-stagger mt-8">
+            <div class="pill-product">
+                <div class="pill-img bg-gray-light">
+                    <img src="images/oud_noir.png" alt="Premium Perfume 1">
+                </div>
+                <div class="pill-info">
+                    <strong>Premium Men Scent</strong>
+                    <span>Exclusive Men's Perfume</span>
+                    <span class="text-orange">$125.00</span>
+                </div>
+                <button class="btn-arrow-circle-dark">→</button>
+            </div>
+            <div class="pill-product active">
+                <div class="pill-img bg-dark">
+                    <img src="images/amber_musk.png" alt="Premium Perfume 2">
+                </div>
+                <div class="pill-info">
+                    <strong>Premium Men Scent</strong>
+                    <span>Exclusive Men's Perfume</span>
+                    <span class="text-orange">$125.00</span>
+                </div>
+                <button class="btn-arrow-circle-dark">→</button>
+            </div>
+            <div class="pill-product">
+                <div class="pill-img bg-peach">
+                    <img src="images/rose_royale.png" alt="Premium Perfume 3">
+                </div>
+                <div class="pill-info">
+                    <strong>Premium Men Scent</strong>
+                    <span>Exclusive Men's Perfume</span>
+                    <span class="text-orange">$125.00</span>
+                </div>
+                <button class="btn-arrow-circle-dark">→</button>
+            </div>
+            <div class="pill-product">
+                <div class="pill-img bg-purple-light">
+                    <img src="images/white_elixir.png" alt="Premium Perfume 4">
+                </div>
+                <div class="pill-info">
+                    <strong>Premium Men Scent</strong>
+                    <span>Exclusive Men's Perfume</span>
+                    <span class="text-orange">$125.00</span>
+                </div>
+                <button class="btn-arrow-circle-dark">→</button>
+            </div>
+            <div class="pill-product">
+                <div class="pill-img bg-brown">
+                    <img src="images/amber_musk.png" alt="Premium Perfume 5">
+                </div>
+                <div class="pill-info">
+                    <strong>Premium Men Scent</strong>
+                    <span>Exclusive Men's Perfume</span>
+                    <span class="text-orange">$125.00</span>
+                </div>
+                <button class="btn-arrow-circle-dark">→</button>
+            </div>
+            <div class="pill-product">
+                <div class="pill-img bg-pink">
+                    <img src="images/oud_noir.png" alt="Premium Perfume 6">
+                </div>
+                <div class="pill-info">
+                    <strong>Premium Men Scent</strong>
+                    <span>Exclusive Men's Perfume</span>
+                    <span class="text-orange">$125.00</span>
+                </div>
+                <button class="btn-arrow-circle-dark">→</button>
+            </div>
+        </div>
+        <div class="text-center mt-8 gs-fade-up">
+            <button class="btn-outline-dark">View All <span>→</span></button>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials-section p-section" id="testimonials">
+        <div class="test-header gs-fade-up">
+            <h2 class="section-title">LOVED BY THOUSANDS WORLDWIDE</h2>
+            <div class="test-controls">
+                <button class="icon-circle">←</button>
+                <button class="icon-circle dark">→</button>
+            </div>
+        </div>
+        <p class="subtitle gs-fade-up">Don't take our word for it—see what our customers have to say.</p>
+
+        <div class="test-grid mt-8 gs-stagger">
+            <div class="test-card">
+                <div class="text-orange text-4xl leading-none">"</div>
+                <p>The fragrances are top-notch. I love the elegant and sophisticated scent that turns heads when I walk
+                    into a room. Absolutely wonderful.</p>
+                <div class="author-info">
+                    <img src="https://i.pravatar.cc/100?img=11" alt="James Stuart" />
+                    <div>
+                        <strong>James Stuart</strong>
+                        <span class="text-gray text-sm">CEO</span>
+                    </div>
+                </div>
+            </div>
+            <div class="test-card">
+                <div class="text-orange text-4xl leading-none">"</div>
+                <p>The fragrances are top-notch. I love the elegant and sophisticated scent that turns heads when I walk
+                    into a room. Absolutely wonderful.</p>
+                <div class="author-info">
+                    <img src="https://i.pravatar.cc/100?img=12" alt="James Stuart" />
+                    <div>
+                        <strong>James Stuart</strong>
+                        <span class="text-gray text-sm">CEO</span>
+                    </div>
+                </div>
+            </div>
+            <div class="test-card">
+                <div class="text-orange text-4xl leading-none">"</div>
+                <p>The fragrances are top-notch. I love the elegant and sophisticated scent that turns heads when I walk
+                    into a room. Absolutely wonderful.</p>
+                <div class="author-info">
+                    <img src="https://i.pravatar.cc/100?img=13" alt="James Stuart" />
+                    <div>
+                        <strong>James Stuart</strong>
+                        <span class="text-gray text-sm">CEO</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter-section p-section gs-fade-up">
+        <div class="newsletter-banner bg-dark text-cream">
+            <div class="nw-left">
+                <h2>STAY UPDATED WITH<br>OUR NEWSLETTER</h2>
+                <div class="subscribe-form mt-4">
+                    <input type="email" placeholder="Enter your email address" />
+                    <button class="btn-subscribe">Subscribe</button>
+                </div>
+            </div>
+            <div class="nw-right">
+                <p>Subscribe to our newsletter to grab early access to our exclusive deals and product launches.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-section p-section">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <h2 class="footer-logo">AL AZMIN</h2>
+                <p>Timeless Scents. Lasting Impressions.</p>
+                <div class="social-links mt-4">
+                    <button class="btn-icon-outline">Tw</button>
+                    <button class="btn-icon-outline">Fb</button>
+                    <button class="btn-icon-outline">In</button>
+                </div>
+            </div>
+            <div class="footer-links">
+                <div class="link-col">
+                    <strong>Shop</strong>
+                    <a href="#">Men's Scents</a>
+                    <a href="#">Women's Scents</a>
+                    <a href="#">Best Sellers</a>
+                </div>
+                <div class="link-col">
+                    <strong>About Us</strong>
+                    <a href="#">Our Story</a>
+                    <a href="#">Stores</a>
+                    <a href="#">Ingredients</a>
+                </div>
+                <div class="link-col">
+                    <strong>Customer Care</strong>
+                    <a href="#">FAQ's</a>
+                    <a href="#">Shipping & Returns</a>
+                    <a href="#">Contact Us</a>
+                </div>
+            </div>
+            <div class="footer-right">
+                <div class="scroll-top">
+                    <button class="btn-arrow-circle-dark">↑</button>
+                </div>
+                <div class="currency-lang mt-4">
+                    <button class="icon-circle">EN</button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom mt-8">
+            <p>&copy; 2026 Al Azmin Perfumes. All Rights Reserved.</p>
+            <div class="footer-bottom-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
